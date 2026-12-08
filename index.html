@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Red Velvet Cake</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/estilo.css">
+
+</head>
+<body>
+
+  <header>
+    <div class="logo-titulo">
+      <img class="logo" src="./imagenes/logo.png" alt="Logo">
+      <h1>Red Velvet Cake</h1>
+    </div>
+
+    <nav class="nav-principal">
+      <a href="#receta">LA RECETA</a>
+      <a href="#similares">RECETAS SIMILARES</a>
+      <a target="_blank" href="https://www.potrerodigital.org/">POTRERO DIGITAL</a>
+      <a href="contactos.html" class="btn-contacto">CONTACTO</a>
+    </nav>
+
+
+    <div class="acciones-header">
+      <button type="button" id="btn-inclusivo" class="btn-inclusivo" onclick="toggleModoInclusivo()">
+        Modo Oscuro
+      </button>
+
+      <div class="redes-contenedor">
+        <a target="_blank" href="https://www.instagram.com/redvelvet.smtown/"><img class="redes" src="./imagenes/insta.jpg" alt="Instagram"></a>
+        <a target="_blank" href="https://www.facebook.com/decorandopastelescakes/posts/receta-paso-a-paso-de-pastel-red-velvet-f%C3%A1cil-y-bien-explicadomolde-recomendadom/1626501066148886/"><img class="redes" src="./imagenes/facebook.jpg" alt="Facebook"></a>
+        <a target="_blank" href="https://www.youtube.com/embed/f3D_cT23a9o?si=NcuFO7P7rtJ-arrG"><img class="redes" src="./imagenes/you.jpg" alt="YouTube"></a>
+      </div>
+    </div>
+  </header>
+
+  <div class="banner-hero">
+    <div class="tarjeta-hero">
+      <h2>Red Velvet Cake</h2>
+      <a href="#receta" class="btn-hero">VER PREPARACIÓN</a>
+    </div>
+  </div>
+
+  <section id="similares" class="seccion-destacados">
+    <h2 class="titulo-seccion">RECETAS SIMILARES</h2>
+    <p class="bajada-seccion">Si te gustó la Red Velvet, también te pueden encantar estas recetas.</p>
+
+    <nav class="grid-recetas">
+      <a target="_blank" href="https://www.recetasderechupete.com/receta-de-pastel-de-chocolate/32959/" class="tarjeta-receta">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&q=80" alt="Pastel de Chocolate">
+        <div class="info-tarjeta">
+          <h3>Pastel de Chocolate</h3>
+          <span>Ver receta →</span>
+        </div>
+      </a>
+
+      <a target="_blank" href="https://www.recetasderechupete.com/tarta-de-queso-fria/34512/" class="tarjeta-receta">
+        <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=500&q=80" alt="Cheesecake de Frutos Rojos">
+        <div class="info-tarjeta">
+          <h3>Cheesecake Frutal</h3>
+          <span>Ver receta →</span>
+        </div>
+      </a>
+
+      <a target="_blank" href="https://www.recetasderechupete.com/brownie-de-chocolate/7839/" class="tarjeta-receta">
+        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=500&q=80" alt="Brownie de Chocolate">
+        <div class="info-tarjeta">
+          <h3>Brownie Húmedo</h3>
+          <span>Ver receta →</span>
+        </div>
+      </a>
+
+      <a target="_blank" href="https://www.recetasderechupete.com/tarta-selva-negra/13726/" class="tarjeta-receta">
+        <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=500&q=80" alt="Tarta Selva Negra">
+        <div class="info-tarjeta">
+          <h3>Tarta Selva Negra</h3>
+          <span>Ver receta →</span>
+        </div>
+      </a>
+    </nav>
+  </section>
+
+  <main id="receta" class="contenedor-receta">
+
+
+    <section class="columna-receta">
+
+
+      <div class="grupo-ingredientes">
+        <div class="bloque-receta">
+          <h2 class="titulo-receta">Ingredientes del Bizcocho</h2>
+          <ul>
+            <li>300 g de harina de trigo</li>
+            <li>30 g de cacao amargo en polvo</li>
+            <li>300-330 g de azúcar</li>
+            <li>250-375 ml de leche entera o buttermilk casero (mezclar leche con zumo de limón y reposar 10-30 min)</li>
+            <li>2-3 huevos a temperatura ambiente</li>
+            <li>120-175 g de mantequilla sin sal a temperatura ambiente</li>
+            <li>30-40 ml de aceite vegetal</li>
+            <li>1-3 cucharaditas de colorante rojo en gel o pasta</li>
+            <li>1 cucharadita de extracto de vainilla</li>
+            <li>1 cucharadita de bicarbonato de sodio</li>
+            <li>1-2 cucharaditas de vinagre de manzana o blanco</li>
+            <li>1/4 cucharadita de sal</li>
+          </ul>
+        </div>
+
+        <div class="bloque-receta">
+          <h2 class="titulo-receta">Ingredientes para el Frosting de Queso</h2>
+          <ol>
+            <li>150-400 g de queso crema tipo Philadelphia o mascarpone a temperatura ambiente.</li>
+            <li>150-300 g de mantequilla sin sal a temperatura ambiente.</li>
+            <li>150-200 g de azúcar glas.</li>
+            <li>1-2 cucharaditas de extracto de vainilla.</li>
+          </ol>
+        </div>
+      </div>
+
+
+      <div class="grupo-preparacion">
+        <div class="bloque-receta">
+          <h2 class="titulo-receta">Preparación del Bizcocho</h2>
+          <ol>
+            <li>Precalienta el horno a 170-180 ºC y prepara 2-3 moldes de 15-20 cm engrasados y con papel de horno.</li>
+            <li>Tamiza la harina, el cacao, el bicarbonato y la sal.</li>
+            <li>Mezcla la leche con el zumo de limón para hacer buttermilk y deja reposar.</li>
+            <li>Bate la mantequilla con el azúcar hasta obtener una crema esponjosa. Añade los huevos uno a uno y la vainilla.</li>
+            <li>Incorpora alternando los ingredientes secos y la leche ácida, mezclando suavemente para no perder aire.</li>
+            <li>Mezcla el vinagre con el bicarbonato y añádelo inmediatamente a la masa.</li>
+            <li>Agrega el colorante rojo y mezcla hasta obtener un tono uniforme.</li>
+            <li>Divide la masa en los moldes y hornea 20-35 minutos según el tamaño del molde. Comprueba con un palillo que salga limpio.</li>
+            <li>Deja enfriar los bizcochos sobre una rejilla antes de desmoldar.</li>
+          </ol>
+        </div>
+
+        <div class="bloque-receta">
+          <h2 class="titulo-receta">Preparación del Frosting</h2>
+          <ol>
+            <li>Bate la mantequilla hasta que esté cremosa.</li>
+            <li>Añade el azúcar glas tamizado y bate a velocidad baja, luego sube la velocidad hasta integrar.</li>
+            <li>Incorpora el queso crema y la vainilla, batiendo hasta obtener una crema homogénea y esponjosa.</li>
+          </ol>
+        </div>
+
+        <div class="bloque-receta">
+          <h2 class="titulo-receta">Montaje de la Torta</h2>
+          <ol>
+            <li>Coloca el primer bizcocho en el plato de presentación y cubre con una capa de frosting.</li>
+            <li>Repite con los siguientes bizcochos y relleno.</li>
+            <li>Cubre toda la tarta con una capa fina de frosting para sellar migas y refrigera 15-30 minutos.</li>
+            <li>Aplica la capa final de frosting y decora al gusto con frutos rojos, migas de bizcocho o chocolate blanco.</li>
+          </ol>
+        </div>
+      </div>
+
+
+      <div class="fila-fotos">
+        <div class="caja-foto">
+          <img src="https://media.diariouno.com.ar/p/b7639290894450a97805d15e42e41860/adjuntos/298/imagenes/009/418/0009418285/1200x675/smart/receta-red-velvetjpg.jpg" alt="Red Velvet Cake terminada">
+        </div>
+        <div class="caja-foto">
+          <img src="https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?w=600&q=80" alt="Porción de Red Velvet Cake">
+        </div>
+      </div>
+
+    </section>
+
+
+    <aside class="columna-videos">
+      <div class="caja-video">
+        <iframe src="https://www.youtube.com/embed/f3D_cT23a9o?si=NcuFO7P7rtJ-arrG" title="Video 1" frameborder="0" allowfullscreen></iframe>
+      </div>
+
+      <div class="caja-video">
+        <iframe src="https://www.youtube.com/embed/f3D_cT23a9o?si=NcuFO7P7rtJ-arrG" title="Video 2" frameborder="0" allowfullscreen></iframe>
+      </div>
+
+      <div class="caja-video video-grande">
+        <iframe src="https://www.youtube.com/embed/f3D_cT23a9o?si=NcuFO7P7rtJ-arrG" title="Video 3" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </aside>
+
+  </main>
+
+
+  <section class="extras-receta">
+    <div class="audio-box">
+      <p>🎵 Música ambiente mientras cocinas:</p>
+      <audio controls src="./sonidos/piano.mp3.mp3"></audio>
+    </div>
+
+    <div class="dato-curioso">
+      <h2>¿Sabías que...?</h2>
+      <p>La Red Velvet no siempre fue tan roja como la conocemos hoy. Su color original aparecía gracias a una reacción natural entre el cacao y algunos ingredientes ácidos.</p>
+      <p>El hotel Waldorf-Astoria de Nueva York lo hizo famoso, pero no fue quien lo inventó, aunque mucha gente creía que era su receta “secreta”.</p>
+    </div>
+  </section>
+
+  <footer>
+    <iframe class="mapa" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2420328344856!2d-73.97403109999999!3d40.75670109999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258fce49f949b%3A0xe2672e2e70a56e79!2s301%20Park%20Ave%2C%20New%20York%2C%20NY%2010022%2C%20EE.%20UU.!5e0!3m2!1ses-419!2sar!4v1796602954772!5m2!1ses-419!2sar" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+
+    <div class="redes-contenedor">
+      <a target="_blank" href="https://www.instagram.com/redvelvet.smtown/"><img class="redes" src="./imagenes/insta.jpg" alt="Instagram"></a>
+      <a target="_blank" href="https://www.facebook.com/decorandopastelescakes/"><img class="redes" src="./imagenes/facebook.jpg" alt="Facebook"></a>
+      <a target="_blank" href="https://www.youtube.com"><img class="redes" src="./imagenes/you.jpg" alt="YouTube"></a>
+    </div>
+
+
+    <button type="button" class="btn-creador" onclick="mostrarDatosCreador()">
+      Datos del creador
+    </button>
+
+    <p class="creditos">Web Master: De la Cruz Valentina (@valenpocita)</p>
+  </footer>
+
+  <script src="./js/script.js">
+
+  </script>
+
+
+  <script src="./js/script.js">
+
+  </script>
+
+
+</body>
+</html>

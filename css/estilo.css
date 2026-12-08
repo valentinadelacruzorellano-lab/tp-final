@@ -1,0 +1,519 @@
+:root {
+  --fondo-crema: #f7f3ee;
+  --bordó-cacao: #6d1d24;
+  --rosa-suave: #e5c3b8;
+  --texto-oscuro: #3b2826;
+  --blanco-calido: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--fondo-crema);
+  font-family: 'Montserrat', sans-serif;
+  color: var(--texto-oscuro);
+  line-height: 1.6;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+header {
+  background-color: var(--blanco-calido);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  border-bottom: 1px solid #e6ddd5;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo-titulo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  width: 70px;
+  height: auto;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  color: var(--bordó-cacao);
+  font-size: 2rem;
+  font-style: italic;
+}
+
+.nav-principal {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.nav-principal a {
+  text-decoration: none;
+  color: var(--texto-oscuro);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 8px 18px;
+  border: 1px solid #cbb8ae;
+  border-radius: 25px;
+  background-color: #faf6f2;
+  transition: all 0.3s ease;
+}
+
+.nav-principal a:hover,
+.nav-principal a.btn-contacto {
+  background-color: var(--rosa-suave);
+  border-color: var(--bordó-cacao);
+  color: var(--bordó-cacao);
+}
+
+.acciones-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn-inclusivo {
+  cursor: pointer;
+  background-color: var(--bordó-cacao);
+  color: var(--blanco-calido);
+  border: 2px solid var(--bordó-cacao);
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-inclusivo:hover {
+  background-color: var(--rosa-suave);
+  color: var(--bordó-cacao);
+}
+
+.redes-contenedor {
+  display: flex;
+  gap: 8px;
+}
+
+.redes {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.2s;
+}
+
+.redes:hover {
+  transform: scale(1.1);
+}
+
+
+.banner-hero {
+  background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url("https://media.diariouno.com.ar/p/b7639290894450a97805d15e42e41860/adjuntos/298/imagenes/009/418/0009418285/1200x675/smart/receta-red-velvetjpg.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 450px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.tarjeta-hero {
+  background-color: rgba(235, 206, 195, 0.92);
+  padding: 35px 45px;
+  border-radius: 30px;
+  text-align: center;
+  max-width: 450px;
+  border: 2px solid var(--bordó-cacao);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.tarjeta-hero h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  color: var(--bordó-cacao);
+  margin: 10px 0 20px 0;
+}
+
+.btn-hero {
+  display: inline-block;
+  text-decoration: none;
+  background-color: var(--blanco-calido);
+  color: var(--bordó-cacao);
+  padding: 10px 24px;
+  border-radius: 25px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 1px solid var(--bordó-cacao);
+  transition: 0.3s;
+}
+
+.btn-hero:hover {
+  background-color: var(--bordó-cacao);
+  color: var(--blanco-calido);
+}
+
+
+.seccion-destacados {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.titulo-seccion {
+  font-family: 'Playfair Display', serif;
+  color: var(--bordó-cacao);
+  font-size: 2rem;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.bajada-seccion {
+  font-size: 0.9rem;
+  color: #7a6663;
+  margin-bottom: 30px;
+}
+
+.grid-recetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.tarjeta-receta {
+  flex: 1 1 220px;
+  background-color: var(--blanco-calido);
+  border-radius: 12px;
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--texto-oscuro);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.tarjeta-receta:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(109, 29, 36, 0.2);
+}
+
+.tarjeta-receta img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.info-tarjeta {
+  padding: 18px;
+  text-align: center;
+}
+
+.info-tarjeta h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  color: var(--bordó-cacao);
+  margin-bottom: 8px;
+}
+
+.info-tarjeta span {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #8c5e58;
+}
+
+
+.contenedor-receta {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 25px;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+
+.columna-receta {
+  flex: 2.2;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  min-width: 0;
+}
+
+.grupo-ingredientes,
+.grupo-preparacion {
+  background-color: var(--blanco-calido);
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.titulo-receta {
+  font-family: 'Playfair Display', serif;
+  color: var(--bordó-cacao);
+  font-size: 1.7rem;
+  border-bottom: 2px solid var(--rosa-suave);
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+ul, ol {
+  padding-left: 22px;
+}
+
+li {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+
+.fila-fotos {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  width: 100%;
+}
+
+.caja-foto {
+  flex: 1;
+  height: 240px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  background-color: var(--blanco-calido);
+}
+
+.caja-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+.columna-videos {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 280px;
+}
+
+.caja-video {
+  background-color: var(--blanco-calido);
+  padding: 12px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  width: 100%;
+}
+
+.caja-video iframe {
+  width: 100%;
+  height: 220px;
+  border-radius: 10px;
+  display: block;
+}
+
+.caja-video.video-grande iframe {
+  height: 300px;
+}
+
+
+.extras-receta {
+  max-width: 1200px;
+  margin: 0 auto 50px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.audio-box {
+  background-color: var(--blanco-calido);
+  padding: 15px 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.audio-box p {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: var(--bordó-cacao);
+}
+
+.dato-curioso {
+  width: 100%;
+  background-color: var(--rosa-suave);
+  padding: 30px;
+  border-radius: 15px;
+  border-left: 6px solid var(--bordó-cacao);
+}
+
+.dato-curioso h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--bordó-cacao);
+  margin-bottom: 12px;
+}
+
+.dato-curioso p {
+  margin-bottom: 10px;
+}
+
+
+footer {
+  background-color: var(--blanco-calido);
+  padding: 40px 20px;
+  text-align: center;
+  border-top: 1px solid #e6ddd5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.mapa {
+  width: 100%;
+  max-width: 600px;
+  height: 250px;
+  border-radius: 12px;
+}
+
+.btn-creador {
+  cursor: pointer;
+  background-color: #faf6f2;
+  color: var(--bordó-cacao);
+  border: 2px solid var(--bordó-cacao);
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-creador:hover {
+  background-color: var(--bordó-cacao);
+  color: var(--blanco-calido);
+}
+
+.creditos {
+  font-size: 0.9rem;
+  color: #7a6663;
+  font-weight: 600;
+}
+
+
+body.modo-inclusivo {
+  background-color: #121212;
+  color: #f5f5f5;
+}
+
+body.modo-inclusivo header,
+body.modo-inclusivo footer,
+body.modo-inclusivo .grupo-ingredientes,
+body.modo-inclusivo .grupo-preparacion,
+body.modo-inclusivo .caja-video,
+body.modo-inclusivo .audio-box,
+body.modo-inclusivo .tarjeta-receta {
+  background-color: #1e1e1e;
+  color: #f5f5f5;
+  border-color: #ffd54f;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+body.modo-inclusivo h1,
+body.modo-inclusivo .titulo-seccion,
+body.modo-inclusivo .titulo-receta,
+body.modo-inclusivo .info-tarjeta h3,
+body.modo-inclusivo .audio-box p,
+body.modo-inclusivo .dato-curioso h2 {
+  color: #ffd54f;
+  border-bottom-color: #ffd54f;
+}
+
+body.modo-inclusivo .bajada-seccion,
+body.modo-inclusivo .info-tarjeta span,
+body.modo-inclusivo .creditos {
+  color: #e0e0e0;
+}
+
+body.modo-inclusivo .nav-principal a {
+  background-color: #2a2a2a;
+  color: #ffffff;
+  border-color: #ffd54f;
+}
+
+body.modo-inclusivo .nav-principal a:hover,
+body.modo-inclusivo .nav-principal a.btn-contacto {
+  background-color: #ffd54f;
+  color: #121212;
+}
+
+body.modo-inclusivo .tarjeta-hero {
+  background-color: rgba(24, 24, 24, 0.95);
+  border-color: #ffd54f;
+}
+
+body.modo-inclusivo .tarjeta-hero h2 {
+  color: #ffd54f;
+}
+
+body.modo-inclusivo .btn-hero,
+body.modo-inclusivo .btn-inclusivo,
+body.modo-inclusivo .btn-creador {
+  background-color: #ffd54f;
+  color: #121212;
+  border-color: #ffd54f;
+}
+
+body.modo-inclusivo .btn-hero:hover,
+body.modo-inclusivo .btn-inclusivo:hover,
+body.modo-inclusivo .btn-creador:hover {
+  background-color: #ffffff;
+  color: #121212;
+  border-color: #ffffff;
+}
+
+body.modo-inclusivo .dato-curioso {
+  background-color: #252525;
+  color: #f5f5f5;
+  border-left-color: #ffd54f;
+}
+
+
+@media (max-width: 900px) {
+  .contenedor-receta {
+    flex-direction: column;
+  }
+
+  .columna-receta,
+  .columna-videos {
+    width: 100%;
+    flex: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .fila-fotos {
+    flex-direction: column;
+  }
+}
